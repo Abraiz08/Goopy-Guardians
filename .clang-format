@@ -1,0 +1,71 @@
+# inspired by https://github.com/electronicarts/EASTL/blob/master/.clang-format
+# --- #
+Language: Cpp
+BasedOnStyle: Google
+Standard: c++20
+# --- #
+AccessModifierOffset: -4
+AlignAfterOpenBracket: BlockIndent
+AlignArrayOfStructures: Right
+AlignConsecutiveAssignments: Consecutive
+AlignConsecutiveDeclarations: Consecutive
+AlignConsecutiveMacros: Consecutive
+AlignEscapedNewlines: Left
+AlignOperands: Align
+AlignTrailingComments: Always
+AllowAllArgumentsOnNextLine: true
+AllowAllParametersOfDeclarationOnNextLine: true
+AllowShortBlocksOnASingleLine: true
+AllowShortCaseExpressionOnASingleLine: true
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLambdasOnASingleLine: Inline
+BinPackArguments: false
+BinPackParameters: OnePerLine
+BitFieldColonSpacing: Both
+BreakAdjacentStringLiterals: true
+BreakAfterAttributes: Always
+BreakBeforeBinaryOperators: NonAssignment
+BreakBeforeBraces: Allman
+BreakBeforeTernaryOperators: true
+BreakBinaryOperations: OnePerLine
+BreakConstructorInitializers: BeforeComma
+BreakInheritanceList: BeforeComma
+BreakStringLiterals: true
+BreakTemplateDeclarations: Yes
+ColumnLimit: 120
+Cpp11BracedListStyle: true
+EmptyLineBeforeAccessModifier: LogicalBlock
+EnumTrailingComma: Insert
+IndentPPDirectives: BeforeHash
+IndentWidth: 4
+InsertNewlineAtEOF: true
+LambdaBodyIndentation: Signature
+LineEnding: LF
+PackConstructorInitializers: Never
+PointerAlignment: Left
+QualifierAlignment: Leave
+RemoveEmptyLinesInUnwrappedLines: true # might need to remove
+SeparateDefinitionBlocks: Always
+SortIncludes:
+  Enabled: false
+SpaceAfterCStyleCast: false
+SpaceAfterLogicalNot: false
+SpaceAfterTemplateKeyword: false
+SpaceAroundPointerQualifiers: Default
+SpaceBeforeAssignmentOperators: true
+SpaceBeforeCaseColon: false
+SpaceBeforeCpp11BracedList: false
+SpaceBeforeCtorInitializerColon: true
+SpaceBeforeInheritanceColon: true
+SpaceBeforeParens: ControlStatementsExceptControlMacros
+SpaceBeforeRangeBasedForLoopColon: false
+SpaceBeforeSquareBrackets: false
+#SpaceInEmptyBraces: Never # CLANG-FORMAT VERSION TOO NEW
+SpacesBeforeTrailingComments: 1
+SpacesInAngles: Leave
+SpacesInContainerLiterals: false
+TabWidth: 4
+#UseTab: ForIndentation
+UseTab: Never
+

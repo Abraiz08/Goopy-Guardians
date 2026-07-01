@@ -1,0 +1,2207 @@
+{ "frames": [
+   {
+    "filename": "!.aseprite",
+    "frame": { "x": 1220, "y": 685, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "%.aseprite",
+    "frame": { "x": 2007, "y": 488, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "'.aseprite",
+    "frame": { "x": 1881, "y": 638, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "(.aseprite",
+    "frame": { "x": 1915, "y": 638, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": ").aseprite",
+    "frame": { "x": 1949, "y": 638, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "+.aseprite",
+    "frame": { "x": 1983, "y": 638, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": ",.aseprite",
+    "frame": { "x": 2017, "y": 638, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "-.aseprite",
+    "frame": { "x": 1349, "y": 659, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "..aseprite",
+    "frame": { "x": 1383, "y": 659, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": ".aseprite",
+    "frame": { "x": 1417, "y": 659, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": ";.aseprite",
+    "frame": { "x": 1519, "y": 660, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "=.aseprite",
+    "frame": { "x": 1553, "y": 660, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "A.aseprite",
+    "frame": { "x": 1587, "y": 660, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "air_enemy_attack 0.aseprite",
+    "frame": { "x": 2015, "y": 68, "w": 24, "h": 61 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 61 },
+    "sourceSize": { "w": 24, "h": 61 },
+    "duration": 100
+   },
+   {
+    "filename": "air_enemy_attack 1.aseprite",
+    "frame": { "x": 2015, "y": 3, "w": 24, "h": 61 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 61 },
+    "sourceSize": { "w": 24, "h": 61 },
+    "duration": 100
+   },
+   {
+    "filename": "air_enemy_attack 2.aseprite",
+    "frame": { "x": 1491, "y": 637, "w": 24, "h": 61 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 61 },
+    "sourceSize": { "w": 24, "h": 61 },
+    "duration": 100
+   },
+   {
+    "filename": "air_enemy_walking 0.aseprite",
+    "frame": { "x": 1463, "y": 637, "w": 24, "h": 61 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 61 },
+    "sourceSize": { "w": 24, "h": 61 },
+    "duration": 100
+   },
+   {
+    "filename": "air_enemy_walking 1.aseprite",
+    "frame": { "x": 1853, "y": 636, "w": 24, "h": 61 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 61 },
+    "sourceSize": { "w": 24, "h": 61 },
+    "duration": 100
+   },
+   {
+    "filename": "air_enemy_walking 2.aseprite",
+    "frame": { "x": 2015, "y": 133, "w": 24, "h": 61 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 61 },
+    "sourceSize": { "w": 24, "h": 61 },
+    "duration": 100
+   },
+   {
+    "filename": "alert_indicator.aseprite",
+    "frame": { "x": 1065, "y": 689, "w": 15, "h": 25 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 15, "h": 25 },
+    "sourceSize": { "w": 15, "h": 25 },
+    "duration": 100
+   },
+   {
+    "filename": "ASTERISK.aseprite",
+    "frame": { "x": 1118, "y": 685, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "B.aseprite",
+    "frame": { "x": 1152, "y": 685, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "BACK_SLASH.aseprite",
+    "frame": { "x": 1186, "y": 685, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "bars 0.aseprite",
+    "frame": { "x": 1855, "y": 550, "w": 192, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 192, "h": 13 },
+    "sourceSize": { "w": 192, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "bars 1.aseprite",
+    "frame": { "x": 1659, "y": 567, "w": 192, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 192, "h": 13 },
+    "sourceSize": { "w": 192, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "bars 2.aseprite",
+    "frame": { "x": 1855, "y": 567, "w": 192, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 192, "h": 13 },
+    "sourceSize": { "w": 192, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "bars 3.aseprite",
+    "frame": { "x": 1659, "y": 550, "w": 192, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 192, "h": 13 },
+    "sourceSize": { "w": 192, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "base_enhancer.aseprite",
+    "frame": { "x": 1720, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "base_enhancer_placed.aseprite",
+    "frame": { "x": 1621, "y": 660, "w": 16, "h": 24 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 24 },
+    "sourceSize": { "w": 16, "h": 24 },
+    "duration": 100
+   },
+   {
+    "filename": "basic_enemy_attack 0.aseprite",
+    "frame": { "x": 1513, "y": 837, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "basic_enemy_attack 1.aseprite",
+    "frame": { "x": 1533, "y": 838, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "basic_enemy_attack 2.aseprite",
+    "frame": { "x": 1798, "y": 838, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "basic_enemy_attack 3.aseprite",
+    "frame": { "x": 1818, "y": 838, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "basic_enemy_attack 4.aseprite",
+    "frame": { "x": 1065, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "basic_enemy_attack 5.aseprite",
+    "frame": { "x": 1085, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "basic_enemy_walking 0.aseprite",
+    "frame": { "x": 1105, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 200
+   },
+   {
+    "filename": "basic_enemy_walking 1.aseprite",
+    "frame": { "x": 1125, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 200
+   },
+   {
+    "filename": "basic_enemy_walking 2.aseprite",
+    "frame": { "x": 1105, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 200
+   },
+   {
+    "filename": "basic_enemy_walking 3.aseprite",
+    "frame": { "x": 2017, "y": 827, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 200
+   },
+   {
+    "filename": "blitz_enemy_attack 0.aseprite",
+    "frame": { "x": 1145, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "blitz_enemy_attack 1.aseprite",
+    "frame": { "x": 1165, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "blitz_enemy_attack 2.aseprite",
+    "frame": { "x": 1185, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "blitz_enemy_attack 3.aseprite",
+    "frame": { "x": 1225, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "blitz_enemy_attack 4.aseprite",
+    "frame": { "x": 1580, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "blitz_enemy_walking 0.aseprite",
+    "frame": { "x": 1600, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "blitz_enemy_walking 1.aseprite",
+    "frame": { "x": 1640, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "blitz_enemy_walking 2.aseprite",
+    "frame": { "x": 1660, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "blitz_enemy_walking 3.aseprite",
+    "frame": { "x": 1640, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "button_alt.aseprite",
+    "frame": { "x": 1859, "y": 794, "w": 76, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 16 },
+    "sourceSize": { "w": 76, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "C.aseprite",
+    "frame": { "x": 1390, "y": 711, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "card_ui.aseprite",
+    "frame": { "x": 1736, "y": 347, "w": 110, "h": 150 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 110, "h": 150 },
+    "sourceSize": { "w": 110, "h": 150 },
+    "duration": 100
+   },
+   {
+    "filename": "COLON.aseprite",
+    "frame": { "x": 1519, "y": 712, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "D.aseprite",
+    "frame": { "x": 1553, "y": 712, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "deactivated_tower.aseprite",
+    "frame": { "x": 1747, "y": 636, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "deactivated_tower_air.aseprite",
+    "frame": { "x": 1084, "y": 637, "w": 49, "h": 44 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 44 },
+    "sourceSize": { "w": 49, "h": 44 },
+    "duration": 100
+   },
+   {
+    "filename": "deactivated_tower_mortar.aseprite",
+    "frame": { "x": 1883, "y": 584, "w": 49, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 50 },
+    "sourceSize": { "w": 49, "h": 50 },
+    "duration": 100
+   },
+   {
+    "filename": "deactivated_tower_radial.aseprite",
+    "frame": { "x": 1945, "y": 425, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "deactivated_tower_sniper.aseprite",
+    "frame": { "x": 1715, "y": 584, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "default.aseprite",
+    "frame": { "x": 2015, "y": 198, "w": 32, "h": 32 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 32 },
+    "sourceSize": { "w": 32, "h": 32 },
+    "duration": 100
+   },
+   {
+    "filename": "default_bakeStrength.aseprite",
+    "frame": { "x": 2048, "y": 39, "w": 1, "h": 1 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 1, "h": 1 },
+    "sourceSize": { "w": 1, "h": 1 },
+    "duration": 100
+   },
+   {
+    "filename": "default_height.aseprite",
+    "frame": { "x": 2048, "y": 39, "w": 1, "h": 1 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 1, "h": 1 },
+    "sourceSize": { "w": 1, "h": 1 },
+    "duration": 100
+   },
+   {
+    "filename": "default_map_ground_texture.aseprite",
+    "frame": { "x": 3, "y": 3, "w": 1024, "h": 1024 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 1024, "h": 1024 },
+    "sourceSize": { "w": 1024, "h": 1024 },
+    "duration": 100
+   },
+   {
+    "filename": "default_normal.aseprite",
+    "frame": { "x": 2043, "y": 39, "w": 1, "h": 1 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 1, "h": 1 },
+    "sourceSize": { "w": 1, "h": 1 },
+    "duration": 100
+   },
+   {
+    "filename": "DOUBLE_QUOTE.aseprite",
+    "frame": { "x": 1167, "y": 737, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "E.aseprite",
+    "frame": { "x": 1201, "y": 737, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "enemy_placeholder 0.aseprite",
+    "frame": { "x": 1740, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "enemy_placeholder 1.aseprite",
+    "frame": { "x": 1680, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "enemy_placeholder 2.aseprite",
+    "frame": { "x": 1453, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "enemy_placeholder 3.aseprite",
+    "frame": { "x": 1265, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "enhancer_placeholder.aseprite",
+    "frame": { "x": 1245, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "e_key.aseprite",
+    "frame": { "x": 2007, "y": 384, "w": 39, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 39, "h": 48 },
+    "sourceSize": { "w": 39, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "F.aseprite",
+    "frame": { "x": 1269, "y": 737, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "FORWARD_SLASH.aseprite",
+    "frame": { "x": 1621, "y": 740, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "freeze_gun.aseprite",
+    "frame": { "x": 2029, "y": 774, "w": 20, "h": 14 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 14 },
+    "sourceSize": { "w": 20, "h": 14 },
+    "duration": 100
+   },
+   {
+    "filename": "G.aseprite",
+    "frame": { "x": 1655, "y": 740, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "goop.aseprite",
+    "frame": { "x": 1205, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "goop_bar.aseprite",
+    "frame": { "x": 1349, "y": 637, "w": 110, "h": 18 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 110, "h": 18 },
+    "sourceSize": { "w": 110, "h": 18 },
+    "duration": 100
+   },
+   {
+    "filename": "green_pixel.aseprite",
+    "frame": { "x": 2043, "y": 34, "w": 2, "h": 1 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2, "h": 1 },
+    "sourceSize": { "w": 2, "h": 1 },
+    "duration": 100
+   },
+   {
+    "filename": "H.aseprite",
+    "frame": { "x": 1689, "y": 740, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "half_bakeStrength.aseprite",
+    "frame": { "x": 2043, "y": 44, "w": 1, "h": 1 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 1, "h": 1 },
+    "sourceSize": { "w": 1, "h": 1 },
+    "duration": 100
+   },
+   {
+    "filename": "health_bar.aseprite",
+    "frame": { "x": 2043, "y": 20, "w": 2, "h": 10 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2, "h": 10 },
+    "sourceSize": { "w": 2, "h": 10 },
+    "duration": 100
+   },
+   {
+    "filename": "hive.aseprite",
+    "frame": { "x": 1943, "y": 248, "w": 80, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 80 },
+    "sourceSize": { "w": 80, "h": 80 },
+    "duration": 100
+   },
+   {
+    "filename": "hud.aseprite",
+    "frame": { "x": 1535, "y": 501, "w": 309, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 309, "h": 40 },
+    "sourceSize": { "w": 309, "h": 40 },
+    "duration": 100
+   },
+   {
+    "filename": "I.aseprite",
+    "frame": { "x": 1723, "y": 740, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "info_box.aseprite",
+    "frame": { "x": 1850, "y": 347, "w": 143, "h": 74 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 143, "h": 74 },
+    "sourceSize": { "w": 143, "h": 74 },
+    "duration": 100
+   },
+   {
+    "filename": "J.aseprite",
+    "frame": { "x": 1757, "y": 740, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "K.aseprite",
+    "frame": { "x": 1791, "y": 740, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "L.aseprite",
+    "frame": { "x": 1031, "y": 741, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "M.aseprite",
+    "frame": { "x": 1859, "y": 742, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "magnet.aseprite",
+    "frame": { "x": 1519, "y": 816, "w": 17, "h": 17 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 17 },
+    "sourceSize": { "w": 17, "h": 17 },
+    "duration": 100
+   },
+   {
+    "filename": "main_background.aseprite",
+    "frame": { "x": 1031, "y": 377, "w": 500, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 256 },
+    "sourceSize": { "w": 500, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "menu_popver.aseprite",
+    "frame": { "x": 1736, "y": 3, "w": 275, "h": 241 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 275, "h": 241 },
+    "sourceSize": { "w": 275, "h": 241 },
+    "duration": 100
+   },
+   {
+    "filename": "mineral.aseprite",
+    "frame": { "x": 1641, "y": 606, "w": 14, "h": 14 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 14, "h": 14 },
+    "sourceSize": { "w": 14, "h": 14 },
+    "duration": 100
+   },
+   {
+    "filename": "module_air.aseprite",
+    "frame": { "x": 1433, "y": 824, "w": 16, "h": 17 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 17 },
+    "sourceSize": { "w": 16, "h": 17 },
+    "duration": 100
+   },
+   {
+    "filename": "module_mortar.aseprite",
+    "frame": { "x": 1413, "y": 824, "w": 16, "h": 17 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 17 },
+    "sourceSize": { "w": 16, "h": 17 },
+    "duration": 100
+   },
+   {
+    "filename": "module_radial.aseprite",
+    "frame": { "x": 1393, "y": 824, "w": 16, "h": 17 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 17 },
+    "sourceSize": { "w": 16, "h": 17 },
+    "duration": 100
+   },
+   {
+    "filename": "module_sniper.aseprite",
+    "frame": { "x": 1540, "y": 816, "w": 16, "h": 18 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 18 },
+    "sourceSize": { "w": 16, "h": 18 },
+    "duration": 100
+   },
+   {
+    "filename": "multiplayer_button.aseprite",
+    "frame": { "x": 1405, "y": 806, "w": 74, "h": 14 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 74, "h": 14 },
+    "sourceSize": { "w": 74, "h": 14 },
+    "duration": 100
+   },
+   {
+    "filename": "N.aseprite",
+    "frame": { "x": 1893, "y": 742, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "O.aseprite",
+    "frame": { "x": 1927, "y": 742, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "P.aseprite",
+    "frame": { "x": 1961, "y": 742, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "pause_key.aseprite",
+    "frame": { "x": 1943, "y": 332, "w": 46, "h": 10 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 46, "h": 10 },
+    "sourceSize": { "w": 46, "h": 10 },
+    "duration": 100
+   },
+   {
+    "filename": "pause_menu.aseprite",
+    "frame": { "x": 1031, "y": 3, "w": 701, "h": 370 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 701, "h": 370 },
+    "sourceSize": { "w": 701, "h": 370 },
+    "duration": 100
+   },
+   {
+    "filename": "PERIOD.aseprite",
+    "frame": { "x": 1383, "y": 659, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "player 0.aseprite",
+    "frame": { "x": 1332, "y": 815, "w": 17, "h": 28 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 28 },
+    "sourceSize": { "w": 17, "h": 28 },
+    "duration": 100
+   },
+   {
+    "filename": "player 1.aseprite",
+    "frame": { "x": 1914, "y": 814, "w": 17, "h": 28 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 28 },
+    "sourceSize": { "w": 17, "h": 28 },
+    "duration": 100
+   },
+   {
+    "filename": "player 2.aseprite",
+    "frame": { "x": 1859, "y": 701, "w": 17, "h": 28 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 28 },
+    "sourceSize": { "w": 17, "h": 28 },
+    "duration": 100
+   },
+   {
+    "filename": "player 3.aseprite",
+    "frame": { "x": 1424, "y": 711, "w": 17, "h": 28 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 28 },
+    "sourceSize": { "w": 17, "h": 28 },
+    "duration": 100
+   },
+   {
+    "filename": "player 4.aseprite",
+    "frame": { "x": 2029, "y": 742, "w": 17, "h": 28 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 28 },
+    "sourceSize": { "w": 17, "h": 28 },
+    "duration": 100
+   },
+   {
+    "filename": "player 5.aseprite",
+    "frame": { "x": 1424, "y": 711, "w": 17, "h": 28 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 28 },
+    "sourceSize": { "w": 17, "h": 28 },
+    "duration": 100
+   },
+   {
+    "filename": "player 6.aseprite",
+    "frame": { "x": 1859, "y": 701, "w": 17, "h": 28 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 28 },
+    "sourceSize": { "w": 17, "h": 28 },
+    "duration": 100
+   },
+   {
+    "filename": "player 7.aseprite",
+    "frame": { "x": 1914, "y": 814, "w": 17, "h": 28 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 28 },
+    "sourceSize": { "w": 17, "h": 28 },
+    "duration": 100
+   },
+   {
+    "filename": "player 8.aseprite",
+    "frame": { "x": 1332, "y": 815, "w": 17, "h": 28 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 28 },
+    "sourceSize": { "w": 17, "h": 28 },
+    "duration": 100
+   },
+   {
+    "filename": "player_down.aseprite",
+    "frame": { "x": 1453, "y": 824, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 0.aseprite",
+    "frame": { "x": 1939, "y": 812, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 1.aseprite",
+    "frame": { "x": 1798, "y": 805, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 2.aseprite",
+    "frame": { "x": 1885, "y": 814, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 3.aseprite",
+    "frame": { "x": 1912, "y": 489, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 4.aseprite",
+    "frame": { "x": 1856, "y": 814, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 5.aseprite",
+    "frame": { "x": 1303, "y": 815, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 6.aseprite",
+    "frame": { "x": 2017, "y": 794, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 7.aseprite",
+    "frame": { "x": 1827, "y": 805, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 8.aseprite",
+    "frame": { "x": 1939, "y": 812, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "player_large 9.aseprite",
+    "frame": { "x": 1968, "y": 812, "w": 25, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 25, "h": 29 },
+    "sourceSize": { "w": 25, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "portal_blue.aseprite",
+    "frame": { "x": 1997, "y": 812, "w": 16, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 29 },
+    "sourceSize": { "w": 16, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "portal_blue_placeholder.aseprite",
+    "frame": { "x": 2027, "y": 278, "w": 20, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 40 },
+    "sourceSize": { "w": 20, "h": 40 },
+    "duration": 100
+   },
+   {
+    "filename": "portal_gun.aseprite",
+    "frame": { "x": 1031, "y": 845, "w": 17, "h": 12 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 17, "h": 12 },
+    "sourceSize": { "w": 17, "h": 12 },
+    "duration": 100
+   },
+   {
+    "filename": "portal_gun_placeholder.aseprite",
+    "frame": { "x": 1560, "y": 816, "w": 20, "h": 14 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 14 },
+    "sourceSize": { "w": 20, "h": 14 },
+    "duration": 100
+   },
+   {
+    "filename": "portal_orange.aseprite",
+    "frame": { "x": 1353, "y": 815, "w": 16, "h": 29 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 29 },
+    "sourceSize": { "w": 16, "h": 29 },
+    "duration": 100
+   },
+   {
+    "filename": "portal_orange_placeholder.aseprite",
+    "frame": { "x": 2027, "y": 234, "w": 20, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 20, "h": 40 },
+    "sourceSize": { "w": 20, "h": 40 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_0.aseprite",
+    "frame": { "x": 1825, "y": 753, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_1.aseprite",
+    "frame": { "x": 1424, "y": 754, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_2.aseprite",
+    "frame": { "x": 1458, "y": 754, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_3.aseprite",
+    "frame": { "x": 1303, "y": 763, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_4.aseprite",
+    "frame": { "x": 1337, "y": 763, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_5.aseprite",
+    "frame": { "x": 1371, "y": 763, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_6.aseprite",
+    "frame": { "x": 1492, "y": 764, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_7.aseprite",
+    "frame": { "x": 1526, "y": 764, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_8.aseprite",
+    "frame": { "x": 1560, "y": 764, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_9.aseprite",
+    "frame": { "x": 1065, "y": 789, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_a.aseprite",
+    "frame": { "x": 1099, "y": 789, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_b.aseprite",
+    "frame": { "x": 1133, "y": 789, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_c.aseprite",
+    "frame": { "x": 1167, "y": 789, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_d.aseprite",
+    "frame": { "x": 1201, "y": 789, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_e.aseprite",
+    "frame": { "x": 1235, "y": 789, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_f.aseprite",
+    "frame": { "x": 1995, "y": 742, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_g.aseprite",
+    "frame": { "x": 1269, "y": 789, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_h.aseprite",
+    "frame": { "x": 1594, "y": 792, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_i.aseprite",
+    "frame": { "x": 1628, "y": 792, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_j.aseprite",
+    "frame": { "x": 1662, "y": 792, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_k.aseprite",
+    "frame": { "x": 1696, "y": 792, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_l.aseprite",
+    "frame": { "x": 1730, "y": 792, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_m.aseprite",
+    "frame": { "x": 1764, "y": 792, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_n.aseprite",
+    "frame": { "x": 1031, "y": 793, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_o.aseprite",
+    "frame": { "x": 1084, "y": 685, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_p.aseprite",
+    "frame": { "x": 1254, "y": 685, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_q.aseprite",
+    "frame": { "x": 1288, "y": 685, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_r.aseprite",
+    "frame": { "x": 1621, "y": 688, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_s.aseprite",
+    "frame": { "x": 1655, "y": 688, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_t.aseprite",
+    "frame": { "x": 1689, "y": 688, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_u.aseprite",
+    "frame": { "x": 1723, "y": 688, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_v.aseprite",
+    "frame": { "x": 1757, "y": 688, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_w.aseprite",
+    "frame": { "x": 1791, "y": 688, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_x.aseprite",
+    "frame": { "x": 1031, "y": 689, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_y.aseprite",
+    "frame": { "x": 1881, "y": 690, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "PREFIX_z.aseprite",
+    "frame": { "x": 1915, "y": 690, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "progress_bar.aseprite",
+    "frame": { "x": 2007, "y": 540, "w": 26, "h": 4 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 26, "h": 4 },
+    "sourceSize": { "w": 26, "h": 4 },
+    "duration": 100
+   },
+   {
+    "filename": "projectile_air.aseprite",
+    "frame": { "x": 1483, "y": 816, "w": 32, "h": 14 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 14 },
+    "sourceSize": { "w": 32, "h": 14 },
+    "duration": 100
+   },
+   {
+    "filename": "projectile_base.aseprite",
+    "frame": { "x": 1641, "y": 624, "w": 9, "h": 8 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 8 },
+    "sourceSize": { "w": 9, "h": 8 },
+    "duration": 100
+   },
+   {
+    "filename": "projectile_large_placeholder 0.aseprite",
+    "frame": { "x": 1519, "y": 637, "w": 10, "h": 10 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 10, "h": 10 },
+    "sourceSize": { "w": 10, "h": 10 },
+    "duration": 100
+   },
+   {
+    "filename": "projectile_large_placeholder 1.aseprite",
+    "frame": { "x": 1065, "y": 718, "w": 10, "h": 10 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 10, "h": 10 },
+    "sourceSize": { "w": 10, "h": 10 },
+    "duration": 100
+   },
+   {
+    "filename": "projectile_mortar.aseprite",
+    "frame": { "x": 1912, "y": 522, "w": 29, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 29, "h": 19 },
+    "sourceSize": { "w": 29, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "projectile_radial.aseprite",
+    "frame": { "x": 1620, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "projectile_sniper.aseprite",
+    "frame": { "x": 1760, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "Q.aseprite",
+    "frame": { "x": 1949, "y": 690, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "QUESTION.aseprite",
+    "frame": { "x": 1983, "y": 690, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "q_key.aseprite",
+    "frame": { "x": 2007, "y": 436, "w": 39, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 39, "h": 48 },
+    "sourceSize": { "w": 39, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "R.aseprite",
+    "frame": { "x": 2017, "y": 690, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "reward_card.aseprite",
+    "frame": { "x": 1623, "y": 377, "w": 84, "h": 116 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 84, "h": 116 },
+    "sourceSize": { "w": 84, "h": 116 },
+    "duration": 100
+   },
+   {
+    "filename": "reward_card_selected.aseprite",
+    "frame": { "x": 1535, "y": 377, "w": 84, "h": 116 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 84, "h": 116 },
+    "sourceSize": { "w": 84, "h": 116 },
+    "duration": 100
+   },
+   {
+    "filename": "S.aseprite",
+    "frame": { "x": 1825, "y": 701, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "single_player_button.aseprite",
+    "frame": { "x": 1939, "y": 794, "w": 74, "h": 14 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 74, "h": 14 },
+    "sourceSize": { "w": 74, "h": 14 },
+    "duration": 100
+   },
+   {
+    "filename": "SPACE.aseprite",
+    "frame": { "x": 1417, "y": 659, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "spawn_point.aseprite",
+    "frame": { "x": 1711, "y": 479, "w": 18, "h": 18 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 18, "h": 18 },
+    "sourceSize": { "w": 18, "h": 18 },
+    "duration": 100
+   },
+   {
+    "filename": "T.aseprite",
+    "frame": { "x": 1451, "y": 702, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tank_enemy_attack 0.aseprite",
+    "frame": { "x": 1594, "y": 764, "w": 16, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 22 },
+    "sourceSize": { "w": 16, "h": 22 },
+    "duration": 20
+   },
+   {
+    "filename": "tank_enemy_attack 1.aseprite",
+    "frame": { "x": 1373, "y": 815, "w": 16, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 22 },
+    "sourceSize": { "w": 16, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "tank_enemy_attack 2.aseprite",
+    "frame": { "x": 1322, "y": 685, "w": 16, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 22 },
+    "sourceSize": { "w": 16, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "tank_enemy_walking 0.aseprite",
+    "frame": { "x": 1473, "y": 834, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "tank_enemy_walking 1.aseprite",
+    "frame": { "x": 1493, "y": 834, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "tank_enemy_walking 2.aseprite",
+    "frame": { "x": 1560, "y": 834, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "tower 0.aseprite",
+    "frame": { "x": 1694, "y": 636, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower 1.aseprite",
+    "frame": { "x": 1641, "y": 636, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower 2.aseprite",
+    "frame": { "x": 1031, "y": 637, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower 3.aseprite",
+    "frame": { "x": 1800, "y": 636, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower 4.aseprite",
+    "frame": { "x": 1747, "y": 636, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_air_critical.aseprite",
+    "frame": { "x": 1190, "y": 637, "w": 49, "h": 44 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 44 },
+    "sourceSize": { "w": 49, "h": 44 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_air_high.aseprite",
+    "frame": { "x": 1296, "y": 637, "w": 49, "h": 44 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 44 },
+    "sourceSize": { "w": 49, "h": 44 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_air_low.aseprite",
+    "frame": { "x": 1243, "y": 637, "w": 49, "h": 44 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 44 },
+    "sourceSize": { "w": 49, "h": 44 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_air_medium.aseprite",
+    "frame": { "x": 1137, "y": 637, "w": 49, "h": 44 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 44 },
+    "sourceSize": { "w": 49, "h": 44 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_critical.aseprite",
+    "frame": { "x": 1800, "y": 636, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_high.aseprite",
+    "frame": { "x": 1694, "y": 636, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_low.aseprite",
+    "frame": { "x": 1031, "y": 637, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_medium.aseprite",
+    "frame": { "x": 1641, "y": 636, "w": 49, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 48 },
+    "sourceSize": { "w": 49, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_mortar_critical.aseprite",
+    "frame": { "x": 1989, "y": 584, "w": 49, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 50 },
+    "sourceSize": { "w": 49, "h": 50 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_mortar_high.aseprite",
+    "frame": { "x": 1535, "y": 606, "w": 49, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 50 },
+    "sourceSize": { "w": 49, "h": 50 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_mortar_low.aseprite",
+    "frame": { "x": 1588, "y": 606, "w": 49, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 50 },
+    "sourceSize": { "w": 49, "h": 50 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_mortar_medium.aseprite",
+    "frame": { "x": 1936, "y": 584, "w": 49, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 49, "h": 50 },
+    "sourceSize": { "w": 49, "h": 50 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_radial 0.aseprite",
+    "frame": { "x": 1597, "y": 545, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_radial 1.aseprite",
+    "frame": { "x": 1535, "y": 545, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_radial 2.aseprite",
+    "frame": { "x": 1850, "y": 489, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_radial 3.aseprite",
+    "frame": { "x": 1945, "y": 486, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_radial 4.aseprite",
+    "frame": { "x": 1945, "y": 425, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_radial_critical.aseprite",
+    "frame": { "x": 1945, "y": 486, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_radial_high.aseprite",
+    "frame": { "x": 1597, "y": 545, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_radial_low.aseprite",
+    "frame": { "x": 1850, "y": 489, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_radial_medium.aseprite",
+    "frame": { "x": 1535, "y": 545, "w": 58, "h": 57 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 57 },
+    "sourceSize": { "w": 58, "h": 57 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_sniper 0.aseprite",
+    "frame": { "x": 1997, "y": 332, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_sniper 1.aseprite",
+    "frame": { "x": 1659, "y": 584, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_sniper 2.aseprite",
+    "frame": { "x": 1827, "y": 584, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_sniper 3.aseprite",
+    "frame": { "x": 1771, "y": 584, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_sniper 4.aseprite",
+    "frame": { "x": 1715, "y": 584, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_sniper_critical.aseprite",
+    "frame": { "x": 1771, "y": 584, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_sniper_high.aseprite",
+    "frame": { "x": 1997, "y": 332, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_sniper_low.aseprite",
+    "frame": { "x": 1827, "y": 584, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tower_sniper_medium.aseprite",
+    "frame": { "x": 1659, "y": 584, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "tutorialBox.aseprite",
+    "frame": { "x": 1736, "y": 248, "w": 203, "h": 95 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 203, "h": 95 },
+    "sourceSize": { "w": 203, "h": 95 },
+    "duration": 100
+   },
+   {
+    "filename": "tutorial_button.aseprite",
+    "frame": { "x": 1373, "y": 841, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "tutorial_map_ground_texture.aseprite",
+    "frame": { "x": 3, "y": 1031, "w": 1024, "h": 896 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 1024, "h": 896 },
+    "sourceSize": { "w": 1024, "h": 896 },
+    "duration": 100
+   },
+   {
+    "filename": "tutorial_sniper_low.aseprite",
+    "frame": { "x": 1827, "y": 584, "w": 52, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 48 },
+    "sourceSize": { "w": 52, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "U.aseprite",
+    "frame": { "x": 1322, "y": 711, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "V.aseprite",
+    "frame": { "x": 1356, "y": 711, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "W.aseprite",
+    "frame": { "x": 1587, "y": 712, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "wall.aseprite",
+    "frame": { "x": 1711, "y": 377, "w": 16, "h": 30 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 30 },
+    "sourceSize": { "w": 16, "h": 30 },
+    "duration": 100
+   },
+   {
+    "filename": "wall_height.aseprite",
+    "frame": { "x": 1711, "y": 411, "w": 16, "h": 30 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 30 },
+    "sourceSize": { "w": 16, "h": 30 },
+    "duration": 100
+   },
+   {
+    "filename": "wall_normal.aseprite",
+    "frame": { "x": 1711, "y": 445, "w": 16, "h": 30 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 30 },
+    "sourceSize": { "w": 16, "h": 30 },
+    "duration": 100
+   },
+   {
+    "filename": "WASD.aseprite",
+    "frame": { "x": 1850, "y": 425, "w": 91, "h": 60 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 91, "h": 60 },
+    "sourceSize": { "w": 91, "h": 60 },
+    "duration": 100
+   },
+   {
+    "filename": "wave_bar.aseprite",
+    "frame": { "x": 2043, "y": 3, "w": 2, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 2, "h": 13 },
+    "sourceSize": { "w": 2, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "wrench.aseprite",
+    "frame": { "x": 1700, "y": 844, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "X.aseprite",
+    "frame": { "x": 1065, "y": 737, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "Y.aseprite",
+    "frame": { "x": 1099, "y": 737, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "Z.aseprite",
+    "frame": { "x": 1133, "y": 737, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "^.aseprite",
+    "frame": { "x": 1235, "y": 737, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   },
+   {
+    "filename": "_.aseprite",
+    "frame": { "x": 1485, "y": 702, "w": 30, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 48 },
+    "sourceSize": { "w": 30, "h": 48 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.15.2-x64",
+  "image": "master_atlas.png",
+  "format": "RGBA8888",
+  "size": { "w": 2052, "h": 1930 },
+  "scale": "1"
+ }
+}

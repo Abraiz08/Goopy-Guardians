@@ -1,0 +1,62 @@
+{
+  "tree_name": "example_spawn_tree",
+  "description": "[POSSIBLY OUTDATED EXAMPLE] Example decision tree for enemy spawning. Contains all the nodes, conditions, actions, info for building, args, etc. DOES NOT HAVE THE ACTUAL FUNCTIONS IMPLEMENTED HEREIN AS THOSE WOULD BE FOUND (IMPLEMENTED) INSIDE SRC/SPAWN_DECISION_TREE.CPP ",
+  "root": "root",
+  "nodes": [
+    {
+      "id": "root",
+      "type": "condition",
+      "function": "spawn_points_gte",
+      "args": {
+        "value": 1
+      },
+      "true_child": "check_wave_stage",
+      "false_child": "no_spawn"
+    },
+    {
+      "id": "check_wave_stage",
+      "type": "condition",
+      "function": "wave_lt",
+      "args": {
+        "value": 5
+      },
+      "true_child": "spawn_normal_tower",
+      "false_child": "check_hive_hp"
+    },
+    {
+      "id": "check_hive_hp",
+      "type": "condition",
+      "function": "hive_hp_percent_lt",
+      "args": {
+        "value": 0.3
+      },
+      "true_child": "spawn_blitz_hive",
+      "false_child": "spawn_tank_tower"
+    },
+    {
+      "id": "spawn_normal_tower",
+      "type": "action",
+      "function": "spawn_normal_tower"
+    },
+    {
+      "id": "spawn_blitz_hive",
+      "type": "action",
+      "function": "spawn_blitz_hive"
+    },
+    {
+      "id": "spawn_tank_tower",
+      "type": "action",
+      "function": "spawn_tank_tower"
+    },
+    {
+      "id": "no_spawn",
+      "type": "action",
+      "function": "no_spawn"
+    }
+  ],
+  "comments": [
+    "This is a VERY VERY VERY simplified example tree structure.",
+    "In final implementation, thid'd be parsed using a JSON parser tree'd be built programmatically AS OPPOSED TO the current manner in which it is being built.",
+    "Finally, this is just an example and a decision tree quite literally can be anything: just ensure that you follow the structure outlined in spawn_decision_tree.hpp and IMPLIED in spawn_decision_tree.cpp."
+  ]
+}
