@@ -1,15 +1,28 @@
 # Goopy Guardians
 
-## Team Name: Goopers (Team 11)
+## [Gameplay video](https://www.youtube.com/watch?v=OBOfEVZTcO8)
+
+## My Contributions (Abraiz Khan)
+
+I built a chunk of the core tower-defense gameplay:
+
+- **Tower system:** tower creation, on/off state tied to the goop economy, destruction and cleanup, and range previews.
+- **Module system:** a polymorphic `Module` interface with sniper, radial, mortar and aerial implementations. Each one defines its own targeting, firing behaviour, base stats and visuals, so swapping a module changes how a tower plays.
+- **Module projectiles:** co-developed the projectile behaviour associated with each module type.
+- **Enhancer system:** placeable items that buff nearby towers with flat and percentage stat modifiers, recalculated as enhancers are placed or removed.
+- **Build system:** grid-based placement with validity checks, a live placement preview, and feedback when the player can't afford a tower or attempts to place them in an invalid location.
+- **Tutorials:** tutorials 3, 4, and 5, teaching about enhancers, modules, and goop management.
+
+## Team Name: Goopers
 
 ### Members:
 
-1. Kevin Wong (30642615)
-2. Lena Wang (93322923)
-3. David Zhang (13376256)
-4. Oleg Yurchenko (51857779)
-5. Abraiz Khan (61043204)
-6. Ch Muhammad Daud Virk (26838482)
+1. Kevin Wong
+2. Lena Wang 
+3. David Zhang
+4. Oleg Yurchenko 
+5. Abraiz Khan 
+6. Ch Muhammad Daud Virk
 
 ## Description:
 
