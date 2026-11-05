@@ -3,7 +3,8 @@
 	url = https://github.com/skypjack/entt.git
 [submodule "ext/imgui"]
 	path = ext/imgui
-	url = git@github.com:ocornut/imgui.git
+	url = https://github.com/ocornut/imgui.git
+	branch = docking
 [submodule "ext/freetype"]
 	path = ext/freetype
 	url = https://gitlab.freedesktop.org/freetype/freetype.git

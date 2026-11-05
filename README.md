@@ -75,10 +75,10 @@ The player must use all these affordances at their disposal to protect the myste
 
 #### Build Steps
 
-1. Ensure you have cmake version 3.3.1 or newer installed.
+1. Ensure you have cmake version 3.5 or newer installed.
 2. After cloning the repository, run `[team11]$ git submodule update --init --recursive` from the project root directory (This will install all external dependencies).
 3. Create a separate build directory and navigate to it, run `[team11]$ mkdir build && cd build` (This will ensure build files are not polluting the root project directory and are localized inside the build directory).
-4. Generate the build files, run `[team11/build]$ cmake ..` (You may need to add an argument to specify a CMAKE_MINIMUM_POLICY_VERSION option, see the options subsection below)
+4. Generate the build files, run `[team11/build]$ cmake ..` 
 5. Build the project, run `[team11/build]$ make` or `[team11/build]$ cmake --build .`.
 6. Run the executable, `[team11/build]$ ./GoopyGuardians` or `[team11/build]$ ./GoopyGuardians.exe` (Please note, the Debug release has ImGui windows rendering debug information. To turn this off, please specify the CMAKE_BUILD_TYPE option, see the options subsection below).
 
@@ -87,7 +87,6 @@ The player must use all these affordances at their disposal to protect the myste
 You can pass options to cmake to specify certain build configurations. This is done using the `-D<OPTION>` argument; note that arguments you have previously passed are cached and will be used for subsequent builds unless otherwise specified by changing the argument. Example to build the Debug version with standard build options: `[team11/build]$ cmake -DCMAKE_BUILD_TYPE=Debug ..`
 
 - `CMAKE_BUILD_TYPE={Debug|Release}`: This option will specify whether you want to build the Debug version or the Release version. Currently, the Release version omits some console print statements and does not render the ImGui UI. NOTE: this does NOT work for Windows, you must instead run `[team11/build]$ cmake --build . --config {Release|Debug}` with the configuration you want to build.
-- `CMAKE_POLICY_VERSION_MINIMUM=<Number>`: This option needs to be set on some machines according to the error being thrown. If you have an error that mentions this option while building, more likely than not you need to run `[team11/build]$ cmake -DCMAKE_POLICY_VERSION_MINIMUM=3.5 ..` (MacOS) or `[team11/build]$ cmake -DCMAKE_POLICY_VERSION_MINIMUM='3.5' ..` (Windows).
 - `IMGUI_VIEWPORTS_ENABLED={ON|OFF}`: This option will render the ImGui windows as separate windows (viewports) when set to `ON`, and will render ImGui entirely within the main window if set to `OFF`. Defaults to `ON`.
 - `OLEG={ON|OFF}`: This option uses Oleg's custom build configuration (Runs some commands during the build process, namely building the `cscope.out` file) when set to `ON`. Defaults to `OFF`.
 
